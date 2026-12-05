@@ -1,0 +1,1 @@
+:root{--brand:#ec4899;--brand-dark:#db2777;--brand-soft:#fdf2f8;--brand-ink:#9d174d}@keyframes fadeIn{0%{opacity:0}to{opacity:1}}.animate-fade-in{animation:.5s ease-out forwards fadeIn}
